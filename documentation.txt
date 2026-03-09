@@ -1,0 +1,23 @@
+PROJECT NAME: Project Version Management System
+
+DESCRIPTION:
+This program manages project information and version updates using C programming and file handling.
+
+FEATURES:
+- Add project information
+- Store project records
+- Display project details
+- Update project version
+
+TECHNOLOGY USED:
+- C Programming
+- File Handling
+- Modular Programming
+- Version Tracking
+
+FILES:
+main.c – Main program
+project.h – Header file
+addinfo.c – Add project information
+displayinfo.c – Show project information
+version.c – Version update module
